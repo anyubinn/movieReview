@@ -1,0 +1,93 @@
+.cardContent {
+    display: flex;
+    justify-content: center;
+    width: 950px;
+    margin: 20px auto 0;
+}
+
+.cardTitle {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.cardLeft {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cardImage {
+    width: 230px;
+    height: 345px;
+    border-radius: 5px;
+}
+
+.likeImage {
+    width: 30px;
+    height: 30px;
+}
+
+.likeImage:hover {
+    cursor: pointer;
+}
+
+.cardMiddle {
+    padding-left: 50px;
+    text-align: left;
+}
+
+.cardMiddle b {
+    color: #BCD;
+}
+
+.cardTitle {
+    padding-bottom: 10px;
+}
+
+.cardStory {
+    padding-top: 30px;
+    padding-bottom: 10px;
+    white-space: pre-wrap;
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+.subStory {
+    white-space: pre-wrap;
+}
+
+.comments {
+    display: flex;
+    margin-left: 10px;
+}
+
+.comments p {
+    margin-left: 5px;
+}
+
+.cardRight {
+    padding-left: 50px;
+}
+
+.rating {
+    margin-top: 30px;
+    margin-bottom: 3px;
+    display: flex;
+    justify-content: space-between;
+    vertical-align: text-bottom;
+}
+
+.divider {
+    background: #9AB;
+    border: 0;
+    height: 0.1px;
+}
+
+.ratingCount {
+    font-size: 13px;
+}
+
+.ratingGraph {
+    margin-top: 15px;
+}

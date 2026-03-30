@@ -1,0 +1,17 @@
+.container {
+    display: flex;
+    align-items: center;
+}
+
+.likeBtn {
+    border: 0;
+    background-color: transparent;
+}
+
+.likeBtn img {
+    width: 25px;
+}
+
+.likeBtn:hover {
+    cursor: pointer;
+}

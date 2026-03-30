@@ -1,0 +1,74 @@
+.wrap {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.wrap h3 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ddd;
+    margin-bottom: 8px;
+}
+
+.commentHr {
+    border: none;
+    width: 1025px;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 16px;
+}
+
+.commentList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 16px;
+}
+
+.commentItem {
+    display: flex;
+    flex-direction: column;
+}
+
+.commentRow {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.poster {
+    width: 65px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.poster:hover {
+    outline: 2px solid limegreen;
+    outline-offset: -2px;
+}
+
+.posterPlaceholder {
+    width: 65px;
+    height: 90px;
+    background-color: #e9ecef;
+    border-radius: 6px;
+}
+
+.commentBody {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+}
+
+.commentDivider {
+    margin-top: 10px;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    opacity: 0.7;
+}

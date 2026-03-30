@@ -1,0 +1,46 @@
+.container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pageList {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.activePageBtn, .pageBtn {
+    margin: 8px;
+    color: white;
+    text-decoration-line: none;
+}
+
+.activePageBtn {
+    background-color: #004fff;
+    padding: 8px 8px;
+    border-radius: 5px;
+}
+
+
+.btn, .banBtn {
+    text-decoration-line: none;
+    background-color: #004fff;
+    padding: 8px 13px;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.banBtn {
+    background-color: #14181C;
+}
+
+.btn:hover {
+    cursor: pointer;
+}
+
+.banBtn:hover {
+    cursor: not-allowed;
+}

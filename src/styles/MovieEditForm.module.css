@@ -1,0 +1,112 @@
+.cardContent {
+    display: flex;
+    justify-content: center;
+    width: 950px;
+    margin: 20px auto 0;
+}
+
+.cardLeft {
+    display: grid;
+}
+
+.cardMiddle {
+    padding-left: 50px;
+    text-align: left;
+}
+
+.cardImage {
+    width: 230px;
+    height: 345px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.release {
+    display: flex;
+    align-items: center;
+}
+
+.cardMiddle input {
+    padding-left: 10px;
+    height: 40px;
+    border-radius: 10px;
+    margin-top: 10px;
+    border: 0;
+    font-size: 15px;
+    background-color: #CDE;
+}
+
+.inputTitle {
+    width: 300px;
+}
+
+.inputYear {
+    width: 6ch;
+}
+
+.inputStory {
+    width: 300px;
+}
+
+.pDirected {
+    margin-left: 3px;
+    margin-right: 3px;
+}
+
+.textarea {
+    padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 10px;
+    height: 210px;
+    width: 290px;
+    border: 0;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #CDE;
+}
+
+.input:focus, .textarea:focus, .inputTitle:focus, .inputYear:focus, .inputStory:focus {
+    outline: none;
+}
+
+.errorMsg {
+    color: red;
+    padding-top: 7px;
+}
+
+.bottom {
+    display: flex;
+    width: 1050px;
+    justify-content: right;
+    margin-top: 20px;
+}
+
+.submitBtn {
+    width: 58px;
+    height: 30px;
+    color: white;
+    font-weight: bold;
+    background-color: limegreen;
+    border-radius: 5px;
+    border: none;
+    margin-right: 13px;
+}
+
+.submitBtn:hover {
+    cursor: pointer;
+}
+
+.cancelButton {
+    width: 58px;
+    height: 30px;
+    color: white;
+    font-weight: bold;
+    background-color: indianred;
+    border-radius: 5px;
+    border: none;
+}
+
+.cancelButton:hover {
+    cursor: pointer;
+}

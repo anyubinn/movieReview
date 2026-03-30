@@ -1,0 +1,12 @@
+.starRating {
+    display: flex;
+    justify-content: center;
+}
+
+.starRating div {
+    border: 0;
+}
+
+.starRating svg:hover {
+    cursor: pointer;
+}

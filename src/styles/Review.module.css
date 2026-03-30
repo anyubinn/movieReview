@@ -1,0 +1,30 @@
+.review {
+    background-color: #456;
+    width: 230px;
+    border-radius: 7px;
+}
+
+.divider {
+    border: solid 0.1px black;
+    padding: 13px;
+}
+
+.review p {
+    color: #BCD;
+}
+
+.reviewBtn {
+    background: none;
+    color: #BCD;
+    font-size: 14px;
+    border: none;
+}
+
+.reviewBtn:hover {
+    cursor: pointer;
+}
+
+.link {
+    text-decoration: none;
+    color: #BCD;
+}

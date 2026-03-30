@@ -1,0 +1,102 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: 0 auto;
+}
+
+.form h1 {
+    margin-top: 20px;
+}
+
+.formOption {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.formOption p {
+    padding-top: 5px;
+}
+
+.formOption label {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.formOption input {
+    height: 40px;
+    border-radius: 10px;
+}
+
+.input {
+    padding-left: 10px;
+    border: 0;
+}
+
+.textarea {
+    padding-top: 5px;
+    padding-left: 10px;
+    height: 100px;
+    border: 0;
+    border-radius: 8px;
+}
+
+.input:focus, .textarea:focus {
+    outline: none;
+}
+
+.previewImage {
+    width: 156px;
+    height: 231px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.errorMsg {
+    color: red;
+    padding-top: 7px;
+}
+
+.buttonDiv {
+    display: flex;
+    justify-content: center;
+}
+
+.submitButton {
+    width: 150px;
+    height: 35px;
+    margin: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    background-color: #004fff;
+    border-radius: 10px;
+    border: none;
+}
+
+.submitButton:hover {
+    cursor: pointer;
+}
+
+.cancelButton {
+    width: 150px;
+    height: 35px;
+    margin: 20px;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    background-color: indianred;
+    border-radius: 10px;
+    border: none;
+}
+
+.cancelButton:hover {
+    cursor: pointer;
+}
+
+.link {
+    margin-top: 10px;
+    text-decoration-color: #9AB;
+    color: #9AB;
+}

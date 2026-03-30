@@ -1,0 +1,53 @@
+.comment {
+    display: flex;
+}
+
+.profile {
+    width: 40px;
+    height: 40px;
+    border-radius: 100px;
+}
+
+.content {
+    margin-left: 20px;
+}
+
+.reviewTop {
+    width: 885px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.removeBtn {
+    border: 0;
+    background-color: transparent;
+    color: #9AB;
+}
+
+.removeBtn:hover {
+    cursor: pointer;
+}
+
+.user {
+    display: flex;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.nickname {
+    margin-right: 10px;
+}
+
+.nickname b {
+    color: #BCD;
+}
+
+.comment h3{
+    text-align: left;
+    margin-top: 10px;
+}
+
+.comment h4 {
+    text-align: left;
+    font-size: 18px;
+}

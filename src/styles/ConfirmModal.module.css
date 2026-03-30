@@ -1,0 +1,45 @@
+.divider {
+    border-bottom: solid 1px black;
+    padding: 10px;
+}
+
+.top {
+    display: flex;
+    justify-content: left;
+}
+
+.middle {
+    padding-top: 20px;
+}
+
+.bottom {
+    display: flex;
+    justify-content: right;
+    margin-top: 20px;
+    justify-items: center;
+}
+
+.confirmBtn {
+    width: 58px;
+    height: 30px;
+    color: white;
+    font-weight: bold;
+    background-color: limegreen;
+    border-radius: 5px;
+    border: none;
+    margin-right: 10px;
+}
+
+.cancelBtn {
+    width: 58px;
+    height: 30px;
+    color: white;
+    font-weight: bold;
+    background-color: indianred;
+    border-radius: 5px;
+    border: none;
+}
+
+.confirmBtn:hover, .cancelBtn:hover {
+    cursor: pointer;
+}

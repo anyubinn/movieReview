@@ -1,0 +1,60 @@
+.userInfo{
+    display: flex;
+    width: 950px;
+    margin: 20px auto 0;
+    align-items: center;
+}
+
+.userInfo p {
+    margin-left: 20px;
+    margin-right: 20px;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.profile {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+}
+
+.profileBtn {
+    width: 220px;
+    height: 25px;
+    color: #C8D4E0;
+    font-weight: bold;
+    background-color: #567;
+    border-radius: 3px;
+    border: none;
+}
+
+.profileBtn:hover {
+    cursor: pointer;
+}
+
+.myMovieInfo {
+    display: flex;
+    width: 950px;
+    margin: 30px auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.myMovieInfo button {
+    margin-right: 20px;
+    border: 0;
+    background-color: transparent;
+    color: #9AB;
+    font-size: 15px;
+}
+
+.myMovieInfo button:hover {
+    cursor: pointer;
+}
+
+.myMovieInfo button:focus {
+    color: white;
+    text-decoration-line: underline;
+    text-decoration-color: limegreen;
+}

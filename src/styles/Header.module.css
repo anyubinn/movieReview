@@ -1,0 +1,45 @@
+.header {
+    display: flex;
+    padding: 20px 100px;
+    justify-content: space-between;
+    background-color: black;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+}
+
+.header h1 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.middle {
+    display: flex;
+    align-items: center;
+    padding-left: 500px;
+}
+
+.middle p {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.profile {
+    width: 28px;
+    height: 28px;
+    border-radius: 100px;
+}
+
+.signOutBtn {
+    border: 0;
+    background-color: transparent;
+}
+
+.signOutBtn:hover {
+    cursor: pointer;
+}

@@ -1,0 +1,26 @@
+.wrap {
+    width: 950px;
+    margin: 0 auto;
+}
+
+.comment, .commentList hr{
+    margin-top: 15px;
+}
+
+.commentHr {
+    background: #9AB;
+    margin-top: 15px;
+    height: 1px;
+    border: 0;
+}
+
+.commentList hr {
+    background: #9AB;
+    border: 0;
+    height: 0.1px;
+}
+
+.commentList {
+    list-style-type: none;
+    padding-left: 0;
+}
